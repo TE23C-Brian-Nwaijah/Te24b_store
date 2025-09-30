@@ -1,0 +1,14 @@
+c:\Users\brian.nwaijah\OneDrive - Academedia\Desktop\prog 1 2.0\Te24b_store\store\bin\Debug\net8.0\store.exe
+c:\Users\brian.nwaijah\OneDrive - Academedia\Desktop\prog 1 2.0\Te24b_store\store\bin\Debug\net8.0\store.deps.json
+c:\Users\brian.nwaijah\OneDrive - Academedia\Desktop\prog 1 2.0\Te24b_store\store\bin\Debug\net8.0\store.runtimeconfig.json
+c:\Users\brian.nwaijah\OneDrive - Academedia\Desktop\prog 1 2.0\Te24b_store\store\bin\Debug\net8.0\store.dll
+c:\Users\brian.nwaijah\OneDrive - Academedia\Desktop\prog 1 2.0\Te24b_store\store\bin\Debug\net8.0\store.pdb
+c:\Users\brian.nwaijah\OneDrive - Academedia\Desktop\prog 1 2.0\Te24b_store\store\obj\Debug\net8.0\store.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\brian.nwaijah\OneDrive - Academedia\Desktop\prog 1 2.0\Te24b_store\store\obj\Debug\net8.0\store.AssemblyInfoInputs.cache
+c:\Users\brian.nwaijah\OneDrive - Academedia\Desktop\prog 1 2.0\Te24b_store\store\obj\Debug\net8.0\store.AssemblyInfo.cs
+c:\Users\brian.nwaijah\OneDrive - Academedia\Desktop\prog 1 2.0\Te24b_store\store\obj\Debug\net8.0\store.csproj.CoreCompileInputs.cache
+c:\Users\brian.nwaijah\OneDrive - Academedia\Desktop\prog 1 2.0\Te24b_store\store\obj\Debug\net8.0\store.dll
+c:\Users\brian.nwaijah\OneDrive - Academedia\Desktop\prog 1 2.0\Te24b_store\store\obj\Debug\net8.0\refint\store.dll
+c:\Users\brian.nwaijah\OneDrive - Academedia\Desktop\prog 1 2.0\Te24b_store\store\obj\Debug\net8.0\store.pdb
+c:\Users\brian.nwaijah\OneDrive - Academedia\Desktop\prog 1 2.0\Te24b_store\store\obj\Debug\net8.0\store.genruntimeconfig.cache
+c:\Users\brian.nwaijah\OneDrive - Academedia\Desktop\prog 1 2.0\Te24b_store\store\obj\Debug\net8.0\ref\store.dll
